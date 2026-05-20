@@ -1,0 +1,27 @@
+.image-container {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* for cards */
+}
+
+.carousel-box {
+  width: 100%;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.carousel-box img {
+  width: auto;
+  height: 70%;   
+  object-fit: contain;
+}
